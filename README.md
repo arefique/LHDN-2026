@@ -4,13 +4,6 @@ A one-page calculator for Malaysian resident individuals filing Form BE. Slide e
 
 Plain HTML, CSS and JavaScript in a single `index.html`. No build step, no server, no tracking. Figures are saved only in the visitor's own browser (localStorage).
 
-## Put it on GitHub Pages
-
-1. Create a new repository on GitHub, e.g. `refund-planner`.
-2. Upload `index.html`, `README.md` and `.nojekyll` to the repository root (Add file → Upload files, then Commit).
-3. Go to **Settings → Pages**. Under *Build and deployment*, set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and Save.
-4. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/` (for this repo: https://arefique.github.io/LHDN-2026/).
-
 GitHub Pages on a free account needs the repository to be **public**. The page holds no personal figures, so that's safe.
 
 Command-line alternative:
